@@ -4,7 +4,7 @@ A modern, responsive and professional developer portfolio built using **Next.js,
 
 ## 🌐 Live Demo
 
-🔗 Live Website: [Add Your Vercel URL]
+🔗 Live Website: [(https://developer-seven-coral.vercel.app/)]
 
 ## 📌 About the Project
 
@@ -150,9 +150,9 @@ Interested in Machine Learning, Software Development and UI/UX Design.
 
 ## 📬 Connect With Me
 
-- GitHub: [Your GitHub Profile](https://github.com/YOUR_USERNAME)
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/YOUR_PROFILE)
-- Email: your.email@example.com
+- GitHub: (https://github.com/thoufeekt361/)
+- LinkedIn: (https://www.linkedin.com/in/thoufeek-t-60838a358/)
+- Email: thoufeekt361@gmail.com
 
 ---
 
